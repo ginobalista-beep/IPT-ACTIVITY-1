@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "199949254101",
+    "project_id": "ipt-activity-5a14f",
+    "storage_bucket": "ipt-activity-5a14f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199949254101:android:a106f2023e174f9e2f915c",
+        "android_client_info": {
+          "package_name": "com.example.myapplication21233"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZYS45k5yXBAneKuXXc4O92zGezsX0Xp8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
